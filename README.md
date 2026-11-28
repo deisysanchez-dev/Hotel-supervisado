@@ -27,7 +27,7 @@ docker run -p 8000:8000 hotel-api
 Documentación interactiva: http://localhost:8000/docs → `POST /predecir`
 
 ## Archivos
-- `Proyecto_Supervisado_Hotel_Booking.ipynb`: notebook completo.
+- `Proyecto_No_Supervisado_Hotel_Booking.ipynb`: segmentación de reservas con K-Means (K = 4), Ward y DBSCAN.
 - `app.py`: API FastAPI.
 - `Dockerfile` y `requirements.txt`: para construir el contenedor.
 - `artefactos/`: modelos entrenados (Árbol de Decisión y K-Means).
